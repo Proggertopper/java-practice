@@ -1,4 +1,4 @@
-package com.darkset;
+package com.darkset.jdbcPracticeWithConnectionAndQueries;
 
 
 import org.hibernate.Session;
@@ -7,7 +7,6 @@ import org.hibernate.Transaction;
 import org.hibernate.cfg.Configuration;
 
 import java.io.IOException;
-import java.util.Properties;
 
 public class ORMpractice {
     public static void main(String[] args) throws IOException {

@@ -1,6 +1,6 @@
 package com.darkset.HQL;
 
-import com.darkset.Category;
+import com.darkset.jdbcPracticeWithConnectionAndQueries.Category;
 import org.hibernate.ScrollableResults;
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;

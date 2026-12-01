@@ -1,4 +1,4 @@
-package com.darkset;
+package com.darkset.jdbcPracticeWithConnectionAndQueries;
 
 import java.math.BigDecimal;
 

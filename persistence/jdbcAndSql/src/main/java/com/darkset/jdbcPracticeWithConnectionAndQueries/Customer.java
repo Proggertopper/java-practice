@@ -1,4 +1,4 @@
-package com.darkset;
+package com.darkset.jdbcPracticeWithConnectionAndQueries;
 
 public record Customer(
         int id,

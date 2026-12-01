@@ -1,6 +1,5 @@
 package com.darkset.AdvanceMappingTypes;
 
-import com.darkset.Category;
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
 import org.hibernate.Transaction;
@@ -9,7 +8,6 @@ import org.hibernate.cfg.Configuration;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.util.TimeZone;
 
 public class PracticeWithAdvancedTypes {
     private final static SessionFactory sessionFactory = new Configuration()

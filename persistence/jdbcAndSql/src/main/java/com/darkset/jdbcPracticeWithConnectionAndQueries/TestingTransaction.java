@@ -1,11 +1,9 @@
-package com.darkset;
+package com.darkset.jdbcPracticeWithConnectionAndQueries;
 
 import com.zaxxer.hikari.HikariConfig;
 import com.zaxxer.hikari.HikariDataSource;
 
 import javax.sql.rowset.CachedRowSet;
-import javax.sql.rowset.JdbcRowSet;
-import javax.sql.rowset.RowSetFactory;
 import javax.sql.rowset.RowSetProvider;
 import java.io.IOException;
 import java.math.BigDecimal;

@@ -1,9 +1,7 @@
 package com.darkset.LifecycleOfHibernateEntity;
 
-import com.darkset.Category;
-import org.hibernate.Session;
+import com.darkset.jdbcPracticeWithConnectionAndQueries.Category;
 import org.hibernate.SessionFactory;
-import org.hibernate.Transaction;
 import org.hibernate.cfg.Configuration;
 
 public class PracticeWithEntityLifecycle {
